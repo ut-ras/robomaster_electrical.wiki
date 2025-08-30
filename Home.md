@@ -1,4 +1,5 @@
-# **Welcome to the UT RoboMaster Electrical repository!**
+## Our Team
+You will be tasked with designing and interfacing the electronics that provide both power and controls to all the components within the robots. 
 
 ## Our Projects
 Our team is in charge of designing 6 PCBs. They are detailed below:
