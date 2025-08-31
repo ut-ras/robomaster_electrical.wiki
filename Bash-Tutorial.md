@@ -88,4 +88,7 @@ This is a **VERY dangerous** command as it instantly deletes the file with no re
 - `Ctrl + R` will let you search past commands with what you type
 - `Ctrl + L` will clear out the terminal window
 
-This tutorial is by no means comprehensive, feel free to use AI tools to help learn about Bash. Getting familiar with it is crucial for using more technical software
+This tutorial is by no means comprehensive, feel free to use AI tools to help learn about Bash.
+
+# Next Steps
+After playing around with these commands to get a feel for them, please move on to the [Git Usage page](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage)
