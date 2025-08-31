@@ -1,1 +1,1 @@
-_Have any burning questions? Feel free to contact **cheebri** or **breezyjoe** on Discord!_
+_Please message the electrical chat on the discord if you have any questions!_
