@@ -1,1 +1,1 @@
-_Please message the electrical chat on the discord if you have any questions!_
+_Please message the `electrical` chat on the discord if you have any questions!_
