@@ -5,10 +5,10 @@
 1. Download [KiCad 9.0](https://www.kicad.org/download/)
    * If you have an older version don't worry about overwriting, you can keep multiple versions simultaneously
 2. Download [Git](https://git-scm.com/downloads)
-   * Since KiCAD does not have any included collaboration features, we use Git to fill in the gaps.\
+   * Since KiCAD does not have any included collaboration features, we use Git to fill in the gaps.
 3. Make a [github account](https://github.com/signup) if you don't already have one
-   * GitHub is a service for hosting Git repositories (projects) and sharing them for collaboration.\
-4. Message your Github username [here](https://discord.com/channels/785324407606083625/1149983172910657597/1411466556994621451), and I will send you an invite to the RoboMaster Electrical team.\
+   * GitHub is a service for hosting Git repositories (projects) and sharing them for collaboration.
+4. Message your Github username [here](https://discord.com/channels/785324407606083625/1149983172910657597/1411466556994621451), and I will send you an invite to the RoboMaster Electrical team.
    * **Check your email** for your github account to find the invite.
 5. Look through the [Bash Tutorial](https://github.com/ut-ras/robomaster_electrical/wiki/Bash-Tutorial) and the [Git Usage](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage) pages to get a feel for our project workflow.
 6. Get started on the [onboarding project](https://github.com/ut-ras/rm_electrical_onboarding.git)
