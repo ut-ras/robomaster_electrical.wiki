@@ -1,5 +1,3 @@
-### This is a quick tutorial on using a command line with BASH for our projects!
-
 # Starting
 
 Open your command-line. If on Windows, we expect you to use Git Bash since it's packaged alongside git. For mac users, use the Terminal application. **This guide will use Git Bash.** You will type commands directly into a console or terminal to perform tasks, rather than clicking buttons in a GUI-based application.
