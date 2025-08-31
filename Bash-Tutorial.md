@@ -1,5 +1,7 @@
 # Context
-Git is natively a CLI (command-line interface) application, meaning that its GUI often doesn't meet our needs. Many other applications that ECE/CS majors use are also based upon CLIs, so learning to use one early on is very important.
+We're used to having GUI's for all the applications we use, but many of applications developed before GUIs existed are based upon CLI's (command-line interfaces)\
+
+Git is natively a CLI application, meaning that its GUI often doesn't meet our needs. Many other applications that ECE/CS majors use are also based upon CLIs, so learning to use one early on is very important.
 
 For this reason I _require_ that all members learn to use Git with Bash, the most common CLI, as a basic skill. Since Windows is most common, this tutorial will show everything from Git Bash, however everything will be the same in the Mac and Linux terminals.
 
