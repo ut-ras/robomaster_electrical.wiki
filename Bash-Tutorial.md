@@ -1,6 +1,5 @@
 # Context
-We're used to having GUI's for all the applications we use, but many of applications developed before GUIs existed are based upon CLI's (command-line interfaces)\
-These applications were interacted with purely through text, making them more lightweight and easier to use in some use cases.
+We're used to having GUI's for everything we use on a daily basis, but many applications developed before GUIs existed are based upon CLI's (command-line interfaces). These applications are interacted with purely through text, making them more lightweight and easier to use in some use cases.
 
 Git is natively a CLI application, meaning that its GUI often doesn't meet our needs. Many other applications that ECE/CS majors use are also based upon CLIs, so learning to use one early on is very important.
 
