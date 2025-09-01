@@ -1,7 +1,7 @@
 ## Requirements
 - Laptop (Windows, Linux, or macOS)
 ## Setup
-1. Download [KiCad 9.0](https://www.kicad.org/download/)
+1. Download the latest version of [KiCad 9.0](https://www.kicad.org/download/)
    * If you have an older version don't worry about overwriting, you can keep multiple versions simultaneously
 2. Download [Git](https://git-scm.com/downloads)
    * Since KiCAD does not have any included collaboration features, we use Git to fill in the gaps.
