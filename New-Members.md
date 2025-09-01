@@ -11,7 +11,7 @@
    * **Check your GitHub accounts's email** to find the invite.
 ## Onboarding
 
-1. Look through the [Bash Tutorial](https://github.com/ut-ras/robomaster_electrical/wiki/Bash-Tutorial) and the [Git Usage](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage) pages (~30 minutes total) to get a feel for our project workflow.
+1. Look through the [Bash Tutorial](https://github.com/ut-ras/robomaster_electrical/wiki/Bash-Tutorial) and the [Git Usage](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage) pages (~30 minutes total) to get a feel for our collaboration tools.
    * I don't expect you to be perfect with Bash and git after reading this, but you'll need this context to really start using it in the onboarding project.
 2. Get started on the [onboarding project](https://github.com/ut-ras/rm_electrical_onboarding.git).
    * This project will take a couple of hours, as it'll guide you through the whole process of characterizing, designing, and ordering a PCB.
