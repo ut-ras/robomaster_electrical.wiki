@@ -8,6 +8,7 @@ For this reason I _require_ that all members learn to use Git with Bash, the mos
 # Starting
 Open your terminal application. If on Windows, use Git Bash since it's packaged alongside git. For macOS and Linux, use the Terminal application. 
 
+Windows users:\
 You can open Git Bash directly from the file explorer using the "Open GIT Bash here" option after right-clicking.
 
 ![openWithGitBash](https://github.com/user-attachments/assets/f3cad28a-2b76-43a4-9601-18eba59a2193)
@@ -80,14 +81,17 @@ This is a **VERY dangerous** command as it instantly deletes the file with no re
 
 # Tips
 - Everything is case-sensitive, and spaces do matter as they break up arguments/modifiers
-- Normal key commands like `Ctrl + C` and `Ctrl + V` don't have the same functions as they normally do, use right click instead
+- Normal key commands like `Ctrl + C` and `Ctrl + V` **don't** have the same functions as they normally do, use right click instead
 - Hit tab to autocomplete as you type a file name or path. Double tap to list the available options in your working directory\
    If it doesn't work, there may be multiple options with what you've typed, or you typed something wrong
-- Use the up and down arrows to view past commands.
+- Use the up and down arrows to view past commands
 - `Ctrl + R` will let you search past commands with what you type
 - `Ctrl + L` will clear out the terminal window
+- `Ctrl + A` will move your cursor to the beginning of your command
+- `Ctrl + E` will move your cursor to the end of your command
 
-This tutorial is by no means comprehensive, feel free to use AI tools to help learn about Bash.
+This tutorial is just a start, there is much you can do with Bash scripting.\
+I encourage you to use AI tools to help learn about Bash, they generally handle scripting problems and questions well.
 
 # Next Steps
 After playing around with these commands to get a feel for them, please move on to the [Git Usage page](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage)
