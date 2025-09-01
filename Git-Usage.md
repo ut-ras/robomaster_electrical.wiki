@@ -15,3 +15,6 @@ These commands are all that you can expect to use in the Electrical team. You ma
 - `git push`: Uploads local commits to a remote repository.
 - `git pull`: Fetches and merges changes from a remote repository into your local branch.
 - `git switch <branch-name>`: Changes branches.
+
+# Next Steps
+Now that you've gotten a feel for Bash and Git, you can begin the [onboarding project](https://github.com/ut-ras/rm_electrical_onboarding).
