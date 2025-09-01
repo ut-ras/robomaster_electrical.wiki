@@ -7,7 +7,7 @@
    * Since KiCAD does not have any included collaboration features, we use Git to fill in the gaps.
 3. Make a [github account](https://github.com/signup) if you don't already have one
    * GitHub is a service for hosting Git repositories (projects) and sharing them for collaboration.
-4. Message your Github username [here](https://discord.com/channels/785324407606083625/1149983172910657597/1411466556994621451), and I will send you an invite to the RoboMaster Electrical team.
+4. Message your github username and your email [here](https://discord.com/channels/785324407606083625/1149983172910657597/1411466556994621451), and I will send you an invite to the RoboMaster Electrical team on github and access to the team's google drive.
    * **Check your email** for your github account to find the invite.
 5. Get situated with our workflow and onboarding project:
    1. Look through the [Bash Tutorial](https://github.com/ut-ras/robomaster_electrical/wiki/Bash-Tutorial) and the [Git Usage](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage) pages to get a feel for our project workflow.
