@@ -10,6 +10,6 @@
 4. Message [here](https://discord.com/channels/785324407606083625/1149983172910657597/1411466556994621451), and I will send you an invite to the RoboMaster Electrical team on github and access to the team's google drive.
    * **Check your email** for your github account to find the invite.
 ## Onboarding
-1. Look through the [Bash Tutorial](https://github.com/ut-ras/robomaster_electrical/wiki/Bash-Tutorial) and the [Git Usage](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage) pages (~15 minutes total) to get a feel for our project workflow.
+1. Look through the [Bash Tutorial](https://github.com/ut-ras/robomaster_electrical/wiki/Bash-Tutorial) and the [Git Usage](https://github.com/ut-ras/robomaster_electrical/wiki/Git-Usage) pages (~20 minutes total) to get a feel for our project workflow.
 2. Get started on the [onboarding project](https://github.com/ut-ras/rm_electrical_onboarding.git)
    * This project will take a few hours, especially if you're completely new, but you'll need everything you learn doing it.
