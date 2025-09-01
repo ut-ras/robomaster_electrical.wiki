@@ -1,6 +1,5 @@
 ## Requirements
 - Laptop (Windows, Linux, or macOS)
-- Mouse (makes KiCAD much easier to work with)
 ## Setup
 1. Download [KiCad 9.0](https://www.kicad.org/download/)
    * If you have an older version don't worry about overwriting, you can keep multiple versions simultaneously
