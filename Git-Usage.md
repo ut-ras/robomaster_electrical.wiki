@@ -1,5 +1,5 @@
 # Guide
-Git is the gold standard for version control, with everyone from giant enterprises to solo developers using it.\
+Git is the gold standard for version control, with everyone from giant enterprises to solo developers using it.
 
 It can be tricky to understand though, so please look through [this guide](https://rogerdudler.github.io/git-guide/) to get a brief overview and the first 4 levels of [this resource](https://learngitbranching.js.org/?locale=en_US) to get a visualization of how Git works.
 
