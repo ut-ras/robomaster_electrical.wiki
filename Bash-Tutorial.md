@@ -1,9 +1,9 @@
 # Context
-We're used to having GUI's for everything we use on a daily basis, but many applications developed before GUIs existed are based upon CLI's (command-line interfaces). These applications are interacted with purely through text, making them more lightweight and easier to use in some use cases.
+While KiCAD has a nice GUI to use, many applications are based upon CLI's (command-line interfaces). These applications are interacted with purely through text commands, with all inputs and outputs being text, which gives them more efficiency and automatability at the expense of intution.
 
-Git is natively a CLI application, meaning that its GUI often doesn't meet our needs. Many other applications that ECE/CS majors use are also based upon CLIs, so learning to use one early on is very important.
+Git, our collaboration tool, is natively a CLI application, so its GUI often doesn't meet our needs. Many other applications that ECE/CS majors use are also based upon CLIs, so learning to use one early on is very important.
 
-For this reason I _require_ that all members learn to use Git with Bash, the most common CLI, as a basic skill. Since Windows is most common, this tutorial will show everything from Git Bash, however everything will be the same in the Mac and Linux terminals.
+For this reason I _require_ that all members learn to use Git with Bash, the most common CLI, as a basic skill. This tutorial will show everything from Git Bash which is installed alongside the Windows version of Git, however everything will be the same in the Mac and Linux terminals.
 
 # Starting
 Open your terminal application. If on Windows, use Git Bash since it's packaged alongside git. For macOS and Linux, use the Terminal application. 
